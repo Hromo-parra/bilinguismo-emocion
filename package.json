@@ -1,0 +1,1 @@
+{"name":"bilinguismo-emocion","version":"0.1.0","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.js","check":"node --check app.js && node --check src/experiment.js && node --check src/stimuli.js && node --check src/storage.js && node --check src/export.js"}}

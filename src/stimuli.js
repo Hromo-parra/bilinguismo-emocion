@@ -1,0 +1,32 @@
+export const STIMULI = [
+  { id:'A-H1', set:'A', category:'high', valence_band:'negative', es:'Un perro grande corrió hacia ti ladrando.', en:'A large dog ran toward you barking.', expected_valence:3, expected_arousal:8 },
+  { id:'A-H2', set:'A', category:'high', valence_band:'positive', es:'Tu nombre fue anunciado como ganador del premio.', en:'Your name was announced as the winner of the award.', expected_valence:8, expected_arousal:8 },
+  { id:'A-H3', set:'A', category:'high', valence_band:'negative', es:'El auto frenó de golpe a pocos metros de ti.', en:'The car braked suddenly a few meters away from you.', expected_valence:2, expected_arousal:8 },
+  { id:'A-H4', set:'A', category:'high', valence_band:'positive', es:'Una persona querida llegó de sorpresa para abrazarte.', en:'Someone you love arrived unexpectedly to hug you.', expected_valence:9, expected_arousal:7 },
+  { id:'A-L1', set:'A', category:'low', valence_band:'positive', es:'Escuchaste la lluvia suave desde una habitación tranquila.', en:'You listened to the soft rain from a quiet room.', expected_valence:7, expected_arousal:3 },
+  { id:'A-L2', set:'A', category:'low', valence_band:'positive', es:'Caminaste lentamente por un jardín al final de la tarde.', en:'You walked slowly through a garden in the late afternoon.', expected_valence:7, expected_arousal:3 },
+  { id:'A-L3', set:'A', category:'low', valence_band:'positive', es:'Una amistad te contó una historia agradable durante el café.', en:'A friend told you a pleasant story over coffee.', expected_valence:7, expected_arousal:3 },
+  { id:'A-L4', set:'A', category:'low', valence_band:'positive', es:'Terminaste una tarea sencilla y ordenaste tu escritorio.', en:'You finished a simple task and organized your desk.', expected_valence:6, expected_arousal:3 },
+  { id:'A-N1', set:'A', category:'neutral', valence_band:'neutral', es:'El cuaderno estaba junto a una lámpara de mesa.', en:'The notebook was beside a desk lamp.', expected_valence:5, expected_arousal:2 },
+  { id:'A-N2', set:'A', category:'neutral', valence_band:'neutral', es:'La puerta del pasillo tenía una manija metálica.', en:'The hallway door had a metal handle.', expected_valence:5, expected_arousal:2 },
+  { id:'A-N3', set:'A', category:'neutral', valence_band:'neutral', es:'Había tres vasos vacíos sobre la repisa.', en:'There were three empty glasses on the shelf.', expected_valence:5, expected_arousal:2 },
+  { id:'A-N4', set:'A', category:'neutral', valence_band:'neutral', es:'El autobús se detuvo frente al edificio gris.', en:'The bus stopped in front of the gray building.', expected_valence:5, expected_arousal:2 },
+  { id:'B-H1', set:'B', category:'high', valence_band:'negative', es:'Alguien gritó tu nombre desde el otro lado de la calle.', en:'Someone shouted your name from across the street.', expected_valence:4, expected_arousal:8 },
+  { id:'B-H2', set:'B', category:'high', valence_band:'positive', es:'Recibiste un mensaje inesperado con una noticia excelente.', en:'You received an unexpected message with excellent news.', expected_valence:9, expected_arousal:8 },
+  { id:'B-H3', set:'B', category:'high', valence_band:'negative', es:'Un vaso cayó al suelo y se rompió junto a tus pies.', en:'A glass fell and shattered on the floor beside your feet.', expected_valence:3, expected_arousal:7 },
+  { id:'B-H4', set:'B', category:'high', valence_band:'positive', es:'La multitud celebró con fuerza cuando llegaste a la meta.', en:'The crowd cheered loudly when you reached the finish line.', expected_valence:9, expected_arousal:8 },
+  { id:'B-L1', set:'B', category:'low', valence_band:'positive', es:'La luz cálida llenó la habitación al atardecer.', en:'The warm light filled the room at sunset.', expected_valence:7, expected_arousal:3 },
+  { id:'B-L2', set:'B', category:'low', valence_band:'positive', es:'Leíste unas páginas mientras bebías algo caliente.', en:'You read a few pages while drinking something warm.', expected_valence:7, expected_arousal:3 },
+  { id:'B-L3', set:'B', category:'low', valence_band:'positive', es:'Te sentaste a descansar bajo la sombra de un árbol.', en:'You sat down to rest under the shade of a tree.', expected_valence:7, expected_arousal:2 },
+  { id:'B-L4', set:'B', category:'low', valence_band:'positive', es:'Una melodía tranquila sonaba suavemente en la habitación.', en:'A calm melody played softly in the room.', expected_valence:7, expected_arousal:3 },
+  { id:'B-N1', set:'B', category:'neutral', valence_band:'neutral', es:'La carpeta azul contenía varias hojas numeradas.', en:'The blue folder contained several numbered pages.', expected_valence:5, expected_arousal:2 },
+  { id:'B-N2', set:'B', category:'neutral', valence_band:'neutral', es:'El reloj marcaba las cuatro y veinte de la tarde.', en:'The clock showed twenty past four in the afternoon.', expected_valence:5, expected_arousal:2 },
+  { id:'B-N3', set:'B', category:'neutral', valence_band:'neutral', es:'Una silla estaba colocada cerca de la ventana.', en:'A chair was placed near the window.', expected_valence:5, expected_arousal:2 },
+  { id:'B-N4', set:'B', category:'neutral', valence_band:'neutral', es:'La caja pequeña tenía una etiqueta blanca.', en:'The small box had a white label.', expected_valence:5, expected_arousal:2 },
+].map((item) => ({ ...item, translation_status:'draft_pending_back_translation', word_count_es:item.es.split(/\s+/).length, word_count_en:item.en.split(/\s+/).length }));
+
+export const PRACTICE = [
+  { id:'P1', language:'es', text:'Una taza blanca estaba sobre la mesa.' },
+  { id:'P2', language:'en', text:'A green book was inside the bag.' },
+  { id:'P3', language:'es', text:'La ventana estaba cerrada esta mañana.' },
+];
