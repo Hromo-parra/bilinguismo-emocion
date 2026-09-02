@@ -14,6 +14,7 @@ Aplicación publicada: <https://hromo-parra.github.io/bilinguismo-emocion/>
 - Valencia 1–9 y tiempo de lectura como resultados secundarios.
 - Comprensión ocasional y registro de pérdida de foco.
 - Perfil bilingüe con edad de adquisición y dominio continuo.
+- Inmersión en contexto anglófono registrada en años, con decimales permitidos (por ejemplo, 0.5 años).
 
 ## Estado científico
 
@@ -22,6 +23,8 @@ Los textos y traducciones son **borradores para pilotaje técnico**. No deben ut
 ## Datos
 
 Los resultados se guardan en IndexedDB, sólo en el navegador utilizado. El modo investigador exporta CSV de ensayos, CSV descriptivo y respaldo JSON. GitHub Pages no recibe ni almacena las respuestas.
+
+Desde la versión 0.1.1, el perfil incluido en el respaldo JSON utiliza `immersion_years`. Los registros históricos conservan `immersion_months` sin alterarse; al combinar versiones, dividir los meses entre 12 para expresarlos en años. Los CSV de ensayos y descriptivos no incluyen este campo del perfil.
 
 ## Verificación
 

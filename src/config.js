@@ -1,5 +1,5 @@
 export const CONFIG = Object.freeze({
-  version: '0.1.0-piloto',
+  version: '0.1.1-piloto',
   timing: { fixationMs: 600, minReadingMs: 300 },
   categories: ['high', 'low', 'neutral'],
   languages: ['es', 'en'],

@@ -5,7 +5,9 @@
 - `session_id`, `participant_id`, `random_seed`, `counterbalance_group`, `sequence`.
 - `age`, `native_language`, `age_first_exposure`, `age_frequent_use`.
 - `english_comprehension`, `english_reading`, `english_speaking`, `english_writing`.
-- `english_use_percent`, `language_dominance`, `immersion_months`, `contexts`.
+- `english_use_percent`, `language_dominance`, `immersion_years`, `contexts`.
+- `immersion_years`: años de inmersión en contexto anglófono; admite fracciones (0.5 = seis meses), entre cero y la edad del participante.
+- Compatibilidad: los registros anteriores a 0.1.1 conservan `immersion_months` en meses. No se migran ni se renombran automáticamente. Para un análisis conjunto, convertir explícitamente esos valores a años dividiendo entre 12. El respaldo JSON conserva los campos originales.
 - `mood_valence`, `mood_arousal`, `status`, `started_at`, `completed_at`.
 
 ## Ensayo
