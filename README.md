@@ -41,3 +41,7 @@ No requiere dependencias ni compilación. Puede publicarse directamente en GitHu
 - `STIMULUS_MATRIX.md`: matriz y proceso de validación.
 - `DATA_DICTIONARY.md`: variables exportadas.
 - `MANUAL-DE-APLICACION.md`: guía de uso y respaldo.
+
+## Demo para presentación
+
+Abre [demo.html](demo.html) o el botón «Demo para presentación» en la app. El recorrido interactivo muestra una versión abreviada del procedimiento con ejemplos ficticios. No solicita consentimiento, no guarda respuestas y no exporta datos de investigación. La demo no reemplaza el protocolo completo ni la sesión de participante.
